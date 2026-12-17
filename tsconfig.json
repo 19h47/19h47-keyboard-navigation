@@ -24,9 +24,6 @@
 				"./*"
 			]
 		},
-		"types": [
-			"@types/node"
-		],
 		"forceConsistentCasingInFileNames": true,
 		"resolveJsonModule": true
 	},

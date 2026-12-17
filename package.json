@@ -7,7 +7,7 @@
 	"author": "Jérémy Levron <jeremylevron@19h47.fr> (https://19h47.fr) ",
 	"main": "dist/main.js",
 	"scripts": {
-		"deploy": "npm login && npm run build && npm publish",
+		"release": "pnpm build && pnpm publish",
 		"dev": "webpack --mode=development --config webpack/webpack.config.js",
 		"build": "webpack --mode=production --config webpack/webpack.config.js",
 		"serve": "webpack-dev-server --mode=development --hot --config webpack/webpack.config.js"
@@ -29,5 +29,6 @@
 		"webpack-dev-server": "4.15.1",
 		"webpack-merge": "^5.4.0",
 		"webpack-notifier": "^1.11.0"
-	}
+	},
+	"packageManager": "pnpm@12.8.1"
 }
