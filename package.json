@@ -1,6 +1,6 @@
 {
 	"name": "@19h47/keyboard-navigation",
-	"version": "1.0.2",
+	"version": "2.0.0",
 	"description": "Control focus by keyboard input",
 	"type": "module",
 	"main": "./dist/keyboard-navigation.umd.cjs",
